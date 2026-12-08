@@ -1,5 +1,4 @@
-# Next.js standalone auf Node 24.
-FROM node:24-slim AS base
+FROM node:26-slim AS base
 WORKDIR /app
 ENV NEXT_TELEMETRY_DISABLED=1
 

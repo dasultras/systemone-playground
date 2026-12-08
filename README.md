@@ -9,7 +9,7 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 <br>
 [![Next.js 16](https://img.shields.io/badge/Next.js-16-black?logo=nextdotjs)](https://nextjs.org)
-[![Node 24](https://img.shields.io/badge/Node-24-5FA04E?logo=nodedotjs&logoColor=white)](https://nodejs.org)
+[![Node 26](https://img.shields.io/badge/Node-26-5FA04E?logo=nodedotjs&logoColor=white)](https://nodejs.org)
 [![TypeScript](https://img.shields.io/badge/TypeScript-6-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org)
 [![Ollama](https://img.shields.io/badge/Ollama-local-000000?logo=ollama&logoColor=white)](https://ollama.com)
 
@@ -48,7 +48,7 @@ Ollama runs natively on the host (GPU/Metal), the container reaches it via `host
 <summary><b>Development</b></summary>
 
 ```bash
-cp .env.example .env    # requires Node 24 and Ollama
+cp .env.example .env    # use Node 26 and Ollama
 npm ci
 npm run dev             # → http://localhost:3000
 ```
