@@ -9,7 +9,7 @@ updates:
     cooldown:
       default-days: 7
     ignore:
-      # Node-Typen folgen der Runtime (Node 24, siehe .node-version).
+      # WHY: Node types follow the minimum supported version in package.json.
       - dependency-name: "@types/node"
         versions: [">=25"]
     groups:
