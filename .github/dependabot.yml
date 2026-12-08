@@ -9,10 +9,6 @@ updates:
     cooldown:
       default-days: 7
     ignore:
-      # TS 7 (Go-Rewrite) liefert kein `typescript/lib/typescript.js` mehr;
-      # freigeben, wenn Next die TS-7-API kennt.
-      - dependency-name: "typescript"
-        versions: [">=7"]
       # Node-Typen folgen der Runtime (Node 24, siehe .node-version).
       - dependency-name: "@types/node"
         versions: [">=25"]
@@ -42,9 +38,9 @@ updates:
     cooldown:
       default-days: 7
     ignore:
-      # Base-Image bleibt auf Node 24 (LTS).
+      # WHY: Node 25 never entered LTS
       - dependency-name: "node"
-        update-types: ["version-update:semver-major"]
+        versions: [">= 25, < 26"]
     groups:
       docker:
         patterns: ["*"]
