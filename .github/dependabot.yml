@@ -12,6 +12,9 @@ updates:
       # Node-Typen folgen der Runtime (Node 24, siehe .node-version).
       - dependency-name: "@types/node"
         versions: [">=25"]
+      # UPSTREAM: Linux x64 GNU bindings crash on CPUs without BMI2 (oxc-project/oxc#30164).
+      - dependency-name: "oxlint"
+        versions: [">=1.95.0"]
     groups:
       npm:
         patterns: ["*"]
