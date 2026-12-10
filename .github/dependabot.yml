@@ -10,9 +10,6 @@ updates:
       time: "05:00"
       timezone: Europe/Berlin
     ignore:
-      # WHY: Node types follow the minimum supported version in package.json.
-      - dependency-name: "@types/node"
-        versions: [">=25"]
       # UPSTREAM: Linux x64 GNU bindings crash on CPUs without BMI2 (oxc-project/oxc#30164).
       - dependency-name: "oxlint"
         versions: [">=1.95.0"]
@@ -48,10 +45,6 @@ updates:
       day: tuesday
       time: "05:00"
       timezone: Europe/Berlin
-    ignore:
-      # WHY: Node 25 never entered LTS
-      - dependency-name: "node"
-        versions: [">= 25, < 26"]
     groups:
       docker:
         patterns: ["*"]
