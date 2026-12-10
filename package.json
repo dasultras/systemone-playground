@@ -5,7 +5,7 @@
   "license": "MIT",
   "type": "module",
   "engines": {
-    "node": ">=24"
+    "node": ">=26"
   },
   "scripts": {
     "dev": "next dev",
@@ -40,7 +40,7 @@
   },
   "devDependencies": {
     "@tailwindcss/turbopack": "^4.3.5",
-    "@types/node": "^24.19.4",
+    "@types/node": "^26",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "oxlint": "1.94.0",
