@@ -9,8 +9,6 @@ updates:
       day: tuesday
       time: "05:00"
       timezone: Europe/Berlin
-    cooldown:
-      default-days: 3
     ignore:
       # WHY: Node types follow the minimum supported version in package.json.
       - dependency-name: "@types/node"
@@ -50,8 +48,6 @@ updates:
       day: tuesday
       time: "05:00"
       timezone: Europe/Berlin
-    cooldown:
-      default-days: 3
     ignore:
       # WHY: Node 25 never entered LTS
       - dependency-name: "node"
