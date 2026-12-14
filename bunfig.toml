@@ -1,0 +1,8 @@
+[fmt]
+printWidth = 120
+endOfLine = "lf"
+ignorePatterns = ["*.md", ".agents/", ".claude/skills/"]
+
+[fmt.sortTailwindcss]
+stylesheet = "./app/globals.css"
+functions = ["cn", "cva"]

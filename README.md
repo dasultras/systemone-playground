@@ -9,7 +9,7 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 <br>
 [![Next.js 16](https://img.shields.io/badge/Next.js-16-black?logo=nextdotjs)](https://nextjs.org)
-[![Node 26](https://img.shields.io/badge/Node-26-5FA04E?logo=nodedotjs&logoColor=white)](https://nodejs.org)
+[![Bun 1.4.4+](https://img.shields.io/badge/Bun-1.4.4%2B-black?logo=bun)](https://bun.com)
 [![TypeScript](https://img.shields.io/badge/TypeScript-6-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org)
 [![Ollama](https://img.shields.io/badge/Ollama-local-000000?logo=ollama&logoColor=white)](https://ollama.com)
 
@@ -48,12 +48,12 @@ Ollama runs natively on the host (GPU/Metal), the container reaches it via `host
 <summary><b>Development</b></summary>
 
 ```bash
-cp .env.example .env    # use Node 26 and Ollama
-npm ci
-npm run dev             # → http://localhost:3000
+cp .env.example .env    # use Bun 1.4.4 or newer and Ollama
+bun install
+bun run dev             # → http://localhost:3000
 ```
 
-`npm run check` (types, OxLint, Prettier) · `npm run fix` · `npm test` · [Dev Container](.devcontainer/devcontainer.json)
+`bun run verify` (types, OxLint, formatting) · `bun run fix` · `bun test` · [Dev Container](.devcontainer/devcontainer.json)
 for VS Code. AI agents: see [AGENTS.md](AGENTS.md).
 
 </details>
@@ -109,8 +109,8 @@ invalid file falls back to the default.
 <summary><b>Evaluation</b></summary>
 
 ```bash
-npm run eval -- --limit 2    # smoke run
-npm run eval                 # 600 synthetic items, split 200/400, raw and averaged
+bun run eval --limit 2   # smoke run
+bun run eval             # 600 synthetic items, split 200/400, raw and averaged
 ```
 
 Runs against a running server (`--base-url`, default `:3000`) with `--models` (default

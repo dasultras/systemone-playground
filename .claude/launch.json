@@ -3,7 +3,7 @@
   "configurations": [
     {
       "name": "web (next dev)",
-      "runtimeExecutable": "npm",
+      "runtimeExecutable": "bun",
       "runtimeArgs": ["run", "dev"],
       "port": 3000
     }

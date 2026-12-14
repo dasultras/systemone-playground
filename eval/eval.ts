@@ -19,7 +19,7 @@ import { generate, items, type Item } from "./items.ts";
 
 /**
  * Evaluation über `POST /api/run`: läuft sequenziell, cacht Rohantworten je Frage unter dem Hash von State, Fakten und
- * Frage als JSONL (Resume; geänderte Fragen werden neu geholt) und schreibt einen Bericht zum Test-Split. Aufruf: `npm run eval -- [--limit 2] [--report-only]`.
+ * Frage als JSONL (Resume; geänderte Fragen werden neu geholt) und schreibt einen Bericht zum Test-Split. Aufruf: `bun run eval [--limit 2] [--report-only]`.
  */
 const { values: args } = parseArgs({
   options: {

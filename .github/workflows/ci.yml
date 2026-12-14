@@ -15,7 +15,7 @@ env:
   IMAGE: ghcr.io/${{ github.repository }}
 
 jobs:
-  # ── Lint, Format, Typecheck, Build ──────────────────────────────────────────
+  # ── Verify, Test, Build ──────────────────────────────────────────
   check:
     runs-on: ubuntu-latest
     env:
@@ -23,24 +23,12 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
-      - uses: actions/setup-node@v7
-        with:
-          node-version-file: .node-version
-          cache: npm
+      - uses: oven-sh/setup-bun@v2
 
-      - run: npm ci
-
-      - name: Lint (OxLint)
-        run: npm run check:lint
-
-      - name: Format-Check (Prettier)
-        run: npm run check:format
-
-      - name: Typecheck (tsc)
-        run: npm run check:type
-
-      - name: Build (Next)
-        run: npm run build
+      - run: bun install --frozen-lockfile
+      - run: bun run verify
+      - run: bun test
+      - run: bun run build
 
   # ── Docker: nur auf SemVer-Tags oder Dispatch ───────────────────────────────
   docker:

@@ -10,9 +10,18 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 
 ## Commands
 
-- `npm run dev` starts the dev server on :3000.
-- `npm run check` checks types (tsc), lint (OxLint) and format (Prettier); `npm run fix` fixes lint/format.
+- `bun run dev` starts the dev server on :3000.
+- `bun run verify` generates Next.js types and checks types, lint (OxLint), and formatting.
+- `bun run fix` fixes lint and formatting. `bun test` runs the tests.
 - `docker compose up` starts the published image from ghcr.io (`compose.yml`).
 - `docker compose -f compose.yml -f compose.dev.yml up --build` builds the image locally (`compose.dev.yml` only adds `build`).
 - In both cases Ollama runs natively on the host; the container reaches it via `host.docker.internal:11434`.
 - Images are pushed to ghcr.io only on tags `v*.*.*` or manual dispatch.
+
+<!-- BEGIN:nextjs-agent-upgrade -->
+
+## Next.js upgrade reminders
+
+Upgrade reminders emitted by this project's installed Next.js CLI during `next dev` or `next build` are part of the `experimental.agentUpgrade` workflow. Follow these reminders' instructions while respecting user instructions declining upgrades.
+
+<!-- END:nextjs-agent-upgrade -->
