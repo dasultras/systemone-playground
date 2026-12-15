@@ -1,4 +1,4 @@
-# Einheitliche Zeilenenden: im Repo immer LF (passt zu .prettierrc endOfLine:lf).
+# Einheitliche Zeilenenden: im Repo immer LF.
 * text=auto eol=lf
 
 # Binärdateien nicht anfassen.

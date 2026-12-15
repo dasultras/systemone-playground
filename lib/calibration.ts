@@ -1,4 +1,4 @@
-/** Kalibrierungs-Kennzahlen für die Evaluation. Rein und ohne Abhängigkeiten, damit `node --test` es direkt lädt. */
+/** Kalibrierungs-Kennzahlen für die Evaluation. */
 export type Pred = { probs: number[]; label: number };
 
 /** Mulberry32: deterministischer Zufall für Generator und Bootstrap. */

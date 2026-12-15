@@ -2,7 +2,7 @@
 # Security-Updates brauchen eine eigene Gruppe (`applies-to`).
 version: 2
 updates:
-  - package-ecosystem: "npm"
+  - package-ecosystem: "bun"
     directory: "/"
     schedule:
       interval: weekly
@@ -14,13 +14,13 @@ updates:
       - dependency-name: "oxlint"
         versions: [">=1.95.0"]
     groups:
-      npm:
+      bun:
         patterns: ["*"]
         update-types: ["minor", "patch"]
-      npm-major:
+      bun-major:
         patterns: ["*"]
         update-types: ["major"]
-      npm-security:
+      bun-security:
         applies-to: security-updates
         patterns: ["*"]
 
