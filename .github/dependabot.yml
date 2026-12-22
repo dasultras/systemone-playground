@@ -9,10 +9,6 @@ updates:
       day: tuesday
       time: "05:00"
       timezone: Europe/Berlin
-    ignore:
-      # UPSTREAM: Linux x64 GNU bindings crash on CPUs without BMI2 (oxc-project/oxc#30164).
-      - dependency-name: "oxlint"
-        versions: [">=1.95.0"]
     groups:
       bun:
         patterns: ["*"]

@@ -2,7 +2,6 @@
   "files.eol": "\n",
   "editor.codeActionsOnSave": {
     "source.organizeImports": "always",
-    "source.fixAll.ts": "always",
-    "source.fixAll.oxc": "always"
+    "source.fixAll.ts": "always"
   }
 }

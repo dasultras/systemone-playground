@@ -6,3 +6,30 @@ ignorePatterns = ["*.md", ".agents/", ".claude/skills/"]
 [fmt.sortTailwindcss]
 stylesheet = "./app/globals.css"
 functions = ["cn", "cva"]
+
+[lint]
+flavor = "oxlint"
+plugins = ["typescript", "unicorn", "react", "nextjs", "jsx-a11y", "import"]
+ignorePatterns = ["node_modules", ".next", "out", "build", "next-env.d.ts", ".agents", ".claude"]
+
+[lint.categories]
+correctness = "error"
+suspicious = "warn"
+perf = "warn"
+
+[lint.rules]
+"oxc/no-map-spread" = "off"
+no-console = "off"
+"react/react-in-jsx-scope" = "off"
+"import/no-unassigned-import" = "off"
+"react/no-array-index-key" = "off"
+"jsx-a11y/prefer-tag-over-role" = "off"
+"react/memo-dependencies" = "off"
+
+[[lint.overrides]]
+files = ["components/ui/**"]
+
+[lint.overrides.rules]
+"jsx-a11y/label-has-associated-control" = "off"
+"react/jsx-no-constructed-context-values" = "off"
+no-shadow = "off"
