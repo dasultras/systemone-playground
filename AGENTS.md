@@ -11,7 +11,7 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 ## Commands
 
 - `bun run dev` starts the dev server on :3000.
-- `bun run verify` generates Next.js types and checks types, lint (OxLint), and formatting.
+- `bun run verify` generates Next.js types, runs `bun check` and `bun lint`, and checks formatting.
 - `bun run fix` fixes lint and formatting. `bun test` runs the tests.
 - `docker compose up` starts the published image from ghcr.io (`compose.yml`).
 - `docker compose -f compose.yml -f compose.dev.yml up --build` builds the image locally (`compose.dev.yml` only adds `build`).

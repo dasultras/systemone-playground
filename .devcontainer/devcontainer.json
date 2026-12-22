@@ -2,7 +2,7 @@
   "name": "System One Playground",
   "image": "mcr.microsoft.com/devcontainers/base:2-trixie",
   "features": {
-    "ghcr.io/devcontainers-extra/features/bun:1": { "version": "1.4.4" },
+    "ghcr.io/devcontainers-extra/features/bun:1": { "version": "1.5.0" },
     "ghcr.io/devcontainers/features/docker-in-docker:4": {},
     "ghcr.io/devcontainers/features/github-cli:1": {}
   },
@@ -12,7 +12,7 @@
   },
   "customizations": {
     "vscode": {
-      "extensions": ["oxc.oxc-vscode", "bradlc.vscode-tailwindcss", "ms-azuretools.vscode-docker"]
+      "extensions": ["bradlc.vscode-tailwindcss", "ms-azuretools.vscode-docker"]
     }
   },
   "remoteUser": "vscode"

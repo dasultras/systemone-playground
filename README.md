@@ -9,7 +9,7 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 <br>
 [![Next.js 16](https://img.shields.io/badge/Next.js-16-black?logo=nextdotjs)](https://nextjs.org)
-[![Bun 1.4.4+](https://img.shields.io/badge/Bun-1.4.4%2B-black?logo=bun)](https://bun.com)
+[![Bun 1.5.0+](https://img.shields.io/badge/Bun-1.5.0%2B-black?logo=bun)](https://bun.com)
 [![TypeScript](https://img.shields.io/badge/TypeScript-6-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org)
 [![Ollama](https://img.shields.io/badge/Ollama-local-000000?logo=ollama&logoColor=white)](https://ollama.com)
 
@@ -48,12 +48,12 @@ Ollama runs natively on the host (GPU/Metal), the container reaches it via `host
 <summary><b>Development</b></summary>
 
 ```bash
-cp .env.example .env    # use Bun 1.4.4 or newer and Ollama
+cp .env.example .env    # use Bun 1.5.0 or newer and Ollama
 bun install
 bun run dev             # → http://localhost:3000
 ```
 
-`bun run verify` (types, OxLint, formatting) · `bun run fix` · `bun test` · [Dev Container](.devcontainer/devcontainer.json)
+`bun run verify` (types, `bun lint`, formatting) · `bun run fix` · `bun test` · [Dev Container](.devcontainer/devcontainer.json)
 for VS Code. AI agents: see [AGENTS.md](AGENTS.md).
 
 </details>
